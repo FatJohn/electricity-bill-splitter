@@ -71,3 +71,7 @@ src/styles.css           # responsive layout 與 visual tokens
 ```
 
 這個工具不需要後端，也不會將輸入資料寫入伺服器或 local storage。
+
+## 授權
+
+本專案以 [MIT License](LICENSE) 授權。
